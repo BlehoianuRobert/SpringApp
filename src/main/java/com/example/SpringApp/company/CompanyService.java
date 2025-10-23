@@ -1,4 +1,4 @@
-package com.embarkx.FirstSpring.company;
+package com.example.SpringApp.company;
 
 import java.util.List;
 

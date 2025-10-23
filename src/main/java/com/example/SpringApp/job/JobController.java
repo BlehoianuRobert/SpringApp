@@ -1,4 +1,4 @@
-package com.embarkx.FirstSpring.job;
+package com.example.SpringApp.job;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

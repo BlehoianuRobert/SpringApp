@@ -1,7 +1,7 @@
-package com.embarkx.FirstSpring.company;
+package com.example.SpringApp.company;
 
-import com.embarkx.FirstSpring.job.Job;
-import com.embarkx.FirstSpring.review.Review;
+import com.example.SpringApp.job.Job;
+import com.example.SpringApp.review.Review;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 

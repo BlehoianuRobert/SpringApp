@@ -1,8 +1,8 @@
-package com.embarkx.FirstSpring.company.impl;
+package com.example.SpringApp.company.impl;
 
-import com.embarkx.FirstSpring.company.Company;
-import com.embarkx.FirstSpring.company.CompanyRepository;
-import com.embarkx.FirstSpring.company.CompanyService;
+import com.example.SpringApp.company.Company;
+import com.example.SpringApp.company.CompanyRepository;
+import com.example.SpringApp.company.CompanyService;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

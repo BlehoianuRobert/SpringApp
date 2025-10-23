@@ -1,4 +1,4 @@
-package com.embarkx.FirstSpring.review;
+package com.example.SpringApp.review;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

@@ -1,6 +1,6 @@
-package com.embarkx.FirstSpring.job;
+package com.example.SpringApp.job;
 
-import com.embarkx.FirstSpring.company.Company;
+import com.example.SpringApp.company.Company;
 import jakarta.persistence.*;
 
 @Entity

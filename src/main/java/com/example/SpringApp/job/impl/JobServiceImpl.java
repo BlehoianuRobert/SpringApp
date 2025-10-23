@@ -1,10 +1,10 @@
-package com.embarkx.FirstSpring.job.impl;
+package com.example.SpringApp.job.impl;
 
-import com.embarkx.FirstSpring.company.Company;
-import com.embarkx.FirstSpring.company.CompanyRepository;
-import com.embarkx.FirstSpring.job.Job;
-import com.embarkx.FirstSpring.job.JobRepository;
-import com.embarkx.FirstSpring.job.JobService;
+import com.example.SpringApp.company.Company;
+import com.example.SpringApp.company.CompanyRepository;
+import com.example.SpringApp.job.Job;
+import com.example.SpringApp.job.JobRepository;
+import com.example.SpringApp.job.JobService;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

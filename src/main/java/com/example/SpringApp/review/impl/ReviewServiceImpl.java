@@ -1,10 +1,10 @@
-package com.embarkx.FirstSpring.review.impl;
+package com.example.SpringApp.review.impl;
 
-import com.embarkx.FirstSpring.company.Company;
-import com.embarkx.FirstSpring.company.CompanyService;
-import com.embarkx.FirstSpring.review.Review;
-import com.embarkx.FirstSpring.review.ReviewRepository;
-import com.embarkx.FirstSpring.review.ReviewService;
+import com.example.SpringApp.company.Company;
+import com.example.SpringApp.company.CompanyService;
+import com.example.SpringApp.review.Review;
+import com.example.SpringApp.review.ReviewRepository;
+import com.example.SpringApp.review.ReviewService;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

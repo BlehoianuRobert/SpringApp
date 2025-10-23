@@ -1,4 +1,4 @@
-package com.embarkx.FirstSpring.job;
+package com.example.SpringApp.job;
 
 import java.util.List;
 

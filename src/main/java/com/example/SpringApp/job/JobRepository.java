@@ -1,4 +1,4 @@
-package com.embarkx.FirstSpring.job;
+package com.example.SpringApp.job;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 

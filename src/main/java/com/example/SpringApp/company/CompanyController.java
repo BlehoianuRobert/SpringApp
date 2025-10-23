@@ -1,4 +1,4 @@
-package com.embarkx.FirstSpring.company;
+package com.example.SpringApp.company;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
