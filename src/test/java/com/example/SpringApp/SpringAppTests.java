@@ -1,10 +1,10 @@
-package com.embarkx.FirstSpring;
+package com.example.SpringApp;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class FirstSpringApplicationTests {
+class SpringAppTests {
 
 	@Test
 	void contextLoads() {
